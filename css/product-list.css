@@ -1,0 +1,239 @@
+
+/* ================================
+   1. CÀI ĐẶT CHUNG
+================================ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5f6fa;
+    color: #333;
+    font-size: 14px;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* ================================
+   2. KHUNG CHÍNH
+================================ */
+.container {
+    width: 95%;
+    max-width: 1400px;
+    margin: 35px auto;
+    padding: 25px;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+}
+
+/* ================================
+   3. TIÊU ĐỀ TRANG
+================================ */
+.page-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.page-title h2 {
+    font-size: 25px;
+    font-weight: 600;
+    color: #333;
+    margin: 0;
+}
+
+.btn-add {
+    display: inline-block;
+    padding: 11px 18px;
+    background-color: #f0ad4e;
+    color: #fff;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.btn-add:hover {
+    background-color: #ec971f;
+    color: #fff;
+}
+
+/* ================================
+   4. THANH TÌM KIẾM
+================================ */
+.search-box {
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.search-box input {
+    width: 100%;
+    max-width: 350px;
+    padding: 11px 14px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    outline: none;
+    font-size: 14px;
+}
+
+.search-box input:focus {
+    border-color: #f0ad4e;
+    box-shadow: 0 0 4px rgba(240, 173, 78, 0.3);
+}
+
+/* ================================
+   5. KHUNG BẢNG
+================================ */
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+/* ================================
+   6. BẢNG SẢN PHẨM
+================================ */
+.product-table {
+    width: 100%;
+    min-width: 850px;
+    border-collapse: separate;
+    border-spacing: 0;
+    background-color: #fff;
+}
+
+/* Tiêu đề bảng cố định khi cuộn */
+.product-table thead th {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+
+    background-color: #fdf3e2;
+    color: #555;
+
+    padding: 16px 12px;
+    text-align: center;
+    white-space: nowrap;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    border-bottom: 2px solid #f0ad4e;
+}
+
+/* Nội dung bảng */
+.product-table tbody td {
+    padding: 13px 12px;
+    text-align: center;
+    vertical-align: middle;
+
+    font-size: 14px;
+    border-bottom: 1px solid #eee;
+}
+
+/* Hiệu ứng khi di chuột */
+.product-table tbody tr:hover {
+    background-color: #fffaf2;
+}
+
+/* ================================
+   7. HÌNH ẢNH SẢN PHẨM
+================================ */
+.product-table img {
+    width: 65px;
+    height: 65px;
+    object-fit: cover;
+    border-radius: 6px;
+    border: 1px solid #eee;
+}
+
+/* ================================
+   8. GIÁ SẢN PHẨM
+================================ */
+.product-table td:nth-child(5) {
+    color: #333;
+    font-weight: 600;
+}
+
+.product-table td:nth-child(6) {
+    color: #e67e22;
+    font-weight: 600;
+}
+
+/* ================================
+   9. NÚT SỬA VÀ XÓA
+================================ */
+.btn-edit,
+.btn-delete {
+    display: inline-block;
+    padding: 8px 12px;
+    border-radius: 5px;
+    color: #fff;
+    font-size: 13px;
+    transition: 0.2s;
+}
+
+.btn-edit {
+    background-color: #5bc0de;
+}
+
+.btn-edit:hover {
+    background-color: #31b0d5;
+    color: #fff;
+}
+
+.btn-delete {
+    background-color: #d9534f;
+}
+
+.btn-delete:hover {
+    background-color: #c9302c;
+    color: #fff;
+}
+
+/* ================================
+   10. THÔNG BÁO
+================================ */
+.alert {
+    padding: 12px 15px;
+    margin-bottom: 18px;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.alert-success {
+    background-color: #dff0d8;
+    color: #3c763d;
+    border: 1px solid #d6e9c6;
+}
+
+.alert-danger {
+    background-color: #f2dede;
+    color: #a94442;
+    border: 1px solid #ebccd1;
+}
+
+/* ================================
+   11. RESPONSIVE
+================================ */
+@media screen and (max-width: 768px) {
+    .container {
+        width: 96%;
+        margin: 15px auto;
+        padding: 15px;
+    }
+
+    .page-title h2 {
+        font-size: 20px;
+    }
+
+    .search-box input {
+        max-width: 100%;
+    }
+}

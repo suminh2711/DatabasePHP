@@ -1,0 +1,128 @@
+
+/* ===== PRODUCT ADD ===== */
+
+.product-page {
+    min-height: 100vh;
+    padding: 25px 35px 60px;
+    background: #f5f6fa;
+    color: #333;
+}
+
+.product-page .container-fluid {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.product-page .page-header {
+    margin: 0 0 28px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid #e5e7eb;
+    color: #263238;
+    font-size: 27px;
+    font-weight: 700;
+}
+
+.product-form-container {
+    width: 100%;
+    max-width: 850px;
+    padding: 30px;
+    background: #fff;
+    border: 1px solid #e8eaf0;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.04);
+}
+
+.product-page .form-group {
+    margin-bottom: 22px;
+}
+
+.product-page .form-group label {
+    display: block;
+    margin-bottom: 9px;
+    color: #374151;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.product-page .form-control {
+    height: 44px;
+    padding: 10px 13px;
+    border: 1px solid #d8dce5;
+    border-radius: 7px;
+    box-shadow: none;
+    font-size: 14px;
+}
+
+.product-page textarea.form-control {
+    height: auto;
+    min-height: 110px;
+    resize: vertical;
+}
+
+.product-page .form-control:focus {
+    border-color: #e6a23c;
+    box-shadow: 0 0 0 3px rgba(230, 162, 60, 0.12);
+}
+
+.product-page .file-input {
+    height: auto;
+    padding: 10px;
+    background: #fafafa;
+}
+
+.product-page .error-message {
+    display: block;
+    margin-top: 7px;
+    color: #dc3545;
+    font-size: 13px;
+}
+
+.product-page .form-actions {
+    margin-top: 28px;
+}
+
+.product-page .form-actions .btn {
+    min-height: 46px;
+    border: none;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.2s ease;
+}
+
+.product-page .btn-warning {
+    background: #e9a23b;
+    color: #fff;
+}
+
+.product-page .btn-warning:hover {
+    background: #d99025;
+}
+
+.product-page .reset-button {
+    background: #7b8492 !important;
+    color: #fff !important;
+}
+
+.product-page .reset-button:hover {
+    background: #626b78 !important;
+}
+
+@media (max-width: 767px) {
+    .product-page {
+        padding: 20px 12px 40px;
+    }
+
+    .product-form-container {
+        padding: 20px 15px;
+    }
+
+    .product-page .page-header {
+        font-size: 23px;
+    }
+
+    .product-page .form-actions .btn {
+        font-size: 12px;
+        padding: 8px 4px;
+    }
+}
